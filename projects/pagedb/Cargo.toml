@@ -1,0 +1,22 @@
+[package]
+name = "pagedb"
+version = "1.0.0"
+edition = "2024"
+description = "A small on-disk key-value database built on a B+tree of 4 KiB pages, the structure inside SQLite and most databases. Get, put, delete, range scans and a REPL. No dependencies."
+license = "MIT"
+authors = ["Sumit <155360729+Sumitrcs@users.noreply.github.com>"]
+repository = "https://github.com/Sumitrcs/pagedb"
+keywords = ["btree", "database", "key-value", "storage-engine", "learning"]
+categories = ["database-implementations", "data-structures", "command-line-utilities"]
+
+[lib]
+name = "pagedb"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pagedb"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1

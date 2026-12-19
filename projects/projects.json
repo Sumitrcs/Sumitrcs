@@ -833,5 +833,28 @@
    "learning"
   ],
   "pages": true
+ },
+ {
+  "repo": "pagedb",
+  "cat": "systems",
+  "lang": "Rust",
+  "emoji": "🗃️",
+  "title": "pagedb",
+  "desc": "An on-disk key-value database built on a B+tree of 4 KiB pages, like SQLite's storage: page splits, leaf-linked range scans, a page cache with fsync, invariant checker and REPL.",
+  "tags": [
+   "Rust",
+   "B+tree",
+   "Database"
+  ],
+  "topics": [
+   "btree",
+   "database",
+   "storage-engine",
+   "key-value",
+   "rust",
+   "data-structures",
+   "systems-programming",
+   "learning"
+  ]
  }
 ]
