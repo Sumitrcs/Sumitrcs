@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "folio-returns"
+version = "1.0.0"
+description = "Mutual fund and SIP returns for Indian investors: XIRR (matching spreadsheets), CAGR, portfolio reports from transactions, SIP and goal planners with step-up and inflation. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sumit", email = "155360729+Sumitrcs@users.noreply.github.com" }]
+keywords = ["xirr", "sip", "mutual-funds", "cagr", "india", "finance", "cli"]
+
+[project.urls]
+Homepage = "https://github.com/Sumitrcs/folio"
+
+[project.scripts]
+folio = "folio.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["folio"]
