@@ -856,5 +856,28 @@
    "systems-programming",
    "learning"
   ]
+ },
+ {
+  "repo": "folio",
+  "cat": "fintech",
+  "lang": "Python",
+  "emoji": "📊",
+  "title": "folio",
+  "desc": "Mutual fund & SIP returns for Indian investors: XIRR that matches spreadsheets (Newton + bisection), CAGR, portfolio reports from transactions, SIP and goal planners with step-up and inflation.",
+  "tags": [
+   "Python",
+   "XIRR",
+   "Mutual funds"
+  ],
+  "topics": [
+   "xirr",
+   "sip",
+   "mutual-funds",
+   "cagr",
+   "india",
+   "personal-finance",
+   "python",
+   "cli"
+  ]
  }
 ]
