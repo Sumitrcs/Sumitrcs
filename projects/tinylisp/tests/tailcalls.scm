@@ -1,0 +1,11 @@
+; a million iterations in constant stack space, and garbage is collected
+(define (count-down n) (if (= n 0) 'done (count-down (- n 1))))
+(count-down 1000000)
+(define (sum-to n acc) (if (= n 0) acc (sum-to (- n 1) (+ acc n))))
+(sum-to 1000000 0)
+(length (iota 100000))
+(foldl + 0 (map (lambda (x) (* 2 x)) (iota 100000)))
+(define (even2? n) (if (= n 0) #t (odd2? (- n 1))))
+(define (odd2? n) (if (= n 0) #f (even2? (- n 1))))
+(even2? 100001)
+(< (gc) 2000)

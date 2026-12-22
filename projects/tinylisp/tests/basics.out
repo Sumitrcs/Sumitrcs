@@ -1,0 +1,52 @@
+42
+-7
+6
+3
+-5
+24
+0
+1
+3
+2
+-2
+3
+#t
+#t
+#f
+#t
+9
+9
+2
+yes
+yes
+no
+#f
+3
+#f
+2
+#f
+#t
+hello
+(1 2 3)
+'x
+(a (b c) . d)
+(1 . 2)
+(1 2 3)
+1
+(2 3)
+2
+(1 2 three "four")
+4
+#t
+#f
+(3 2 1)
+(1 2 3 4)
+c
+#t
+#t
+#f
+(b 2)
+"hi \"there\"\n"
+#t
+displayed without quotes
+"written with quotes"

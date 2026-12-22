@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://sumitrcs.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitrcs.github.io-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-40%20projects-0f9d76?style=for-the-badge&logo=github" alt="40 projects"/></a>
+  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-41%20projects-0f9d76?style=for-the-badge&logo=github" alt="41 projects"/></a>
 </p>
 
 ---
@@ -75,6 +75,7 @@
 | 🐚 [**tinysh**](https://github.com/Sumitrcs/tinysh) | A Unix shell in C: lexer, recursive-descent parser, fork/exec, pipes, redirections, && || ;, $VARS, quotes, globbing, builtins and Ctrl-C. Tested against /bin/sh. | `C` |
 | 🗄️ [**snapvault**](https://github.com/Sumitrcs/snapvault) | Deduplicating, incremental backups like restic and borg: content-defined chunking (FastCDC gear hash), SHA-256 content-addressed storage, snapshots, restore, diff, check and prune. | `Python` |
 | 🗃️ [**pagedb**](https://github.com/Sumitrcs/pagedb) | An on-disk key-value database built on a B+tree of 4 KiB pages, like SQLite's storage: page splits, leaf-linked range scans, a page cache with fsync, invariant checker and REPL. | `Rust` |
+| λ [**tinylisp**](https://github.com/Sumitrcs/tinylisp) | A Scheme-like Lisp interpreter in C with a mark-and-sweep garbage collector, closures and proper tail calls. GC stress mode plus AddressSanitizer catches every missing root. | `C` |
 
 ### 🛠️ Developer tools & backend
 
