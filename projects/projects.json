@@ -879,5 +879,28 @@
    "python",
    "cli"
   ]
+ },
+ {
+  "repo": "tinylisp",
+  "cat": "systems",
+  "lang": "C",
+  "emoji": "λ",
+  "title": "tinylisp",
+  "desc": "A Scheme-like Lisp interpreter in C with a mark-and-sweep garbage collector, closures and proper tail calls. GC stress mode plus AddressSanitizer catches every missing root.",
+  "tags": [
+   "C",
+   "Interpreter",
+   "Garbage collector"
+  ],
+  "topics": [
+   "lisp",
+   "scheme",
+   "interpreter",
+   "garbage-collector",
+   "c",
+   "programming-languages",
+   "closures",
+   "learning"
+  ]
  }
 ]

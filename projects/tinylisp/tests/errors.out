@@ -1,0 +1,13 @@
+error: car: expected a pair, got ()
+error: unbound variable: undefined-thing
+error: +: expected a number
+error: quotient: division by zero
+error: *: integer overflow
+error: not a procedure: the first element of a call must be a procedure
+error: too few arguments
+error: too many arguments
+error: cons: expected 2 arguments, got 1
+error: custom message
+error: recursion too deep (more than 10000 nested calls)
+still-running
+error: length: not a proper list
