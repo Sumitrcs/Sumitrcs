@@ -902,5 +902,28 @@
    "closures",
    "learning"
   ]
+ },
+ {
+  "repo": "volley",
+  "cat": "tools",
+  "lang": "Go",
+  "emoji": "🎯",
+  "title": "volley",
+  "desc": "An HTTP load tester like hey/wrk: worker pool, -qps pacing, duration mode, p50/p90/p99 from a constant-memory log-linear histogram, latency chart, grouped errors and JSON output.",
+  "tags": [
+   "Go",
+   "Load testing",
+   "Concurrency"
+  ],
+  "topics": [
+   "load-testing",
+   "http",
+   "benchmark",
+   "golang",
+   "concurrency",
+   "latency",
+   "histogram",
+   "cli"
+  ]
  }
 ]
