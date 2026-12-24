@@ -33,4 +33,8 @@
     <loc>https://sumitrcs.github.io/tinyui/</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://sumitrcs.github.io/gitviz/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
