@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>gitviz: learn git branching by doing it</title>
+  <meta name="description" content="An interactive git playground: type git commands (commit, branch, checkout, merge, rebase, reset, cherry-pick) and watch the commit graph change. Runs in your browser." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23d9480f'/%3E%3Cpath d='M5 3v10M5 9c0-3 6-2 6-5' stroke='%23fff' stroke-width='1.6' fill='none'/%3E%3Ccircle cx='5' cy='3' r='1.6' fill='%23fff'/%3E%3Ccircle cx='5' cy='13' r='1.6' fill='%23fff'/%3E%3Ccircle cx='11' cy='4' r='1.6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>gitviz</h1>
+      <p>Type git commands and watch the commit graph change. Nothing to install; your real repositories are never touched.</p>
+    </header>
+
+    <section class="card">
+      <div id="graph" class="graph" title="Click a commit to put its id in the command"></div>
+      <div class="legend">
+        <span><i class="dot"></i> commit</span><span><i class="pill"></i> branch</span>
+        <span><i class="pill headpill"></i> HEAD (where you are)</span><span><i class="dot faded"></i> unreachable (no branch points here)</span>
+      </div>
+    </section>
+
+    <section class="card terminal">
+      <div id="output" class="output" aria-live="polite"></div>
+      <label class="prompt"><span>$ git</span><input id="command" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="commit -m &quot;first&quot;" aria-label="git command" /></label>
+      <div class="buttons">
+        <button id="undo" type="button">Undo</button>
+        <button id="reset" type="button">Start over</button>
+        <button id="share" type="button">Share</button>
+      </div>
+      <div class="buttons examples">
+        <span>Examples:</span>
+        <button type="button" data-try="git checkout -b feature;git commit -m &quot;add login&quot;;git commit -m &quot;add logout&quot;;git checkout main;git commit -m &quot;fix typo&quot;;git merge feature">merge</button>
+        <button type="button" data-try="git checkout -b topic;git commit -m &quot;step 1&quot;;git commit -m &quot;step 2&quot;;git checkout main;git commit -m &quot;hotfix&quot;;git checkout topic;git rebase main">rebase</button>
+        <button type="button" data-try="git commit;git commit;git reset --hard HEAD~2">reset</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Missions</h2>
+      <ol id="missions" class="missions"></ol>
+      <details>
+        <summary>Commands you can use</summary>
+        <ul class="cheats">
+          <li><code>commit -m "msg"</code> new commit on top of HEAD</li>
+          <li><code>branch name</code> new branch here &nbsp; <code>branch -d name</code> delete</li>
+          <li><code>checkout name</code> / <code>switch name</code> move HEAD &nbsp; <code>checkout -b name</code> create and move</li>
+          <li><code>checkout C2</code>, <code>checkout HEAD~1</code> detached HEAD on a commit</li>
+          <li><code>merge name</code> fast-forward or a merge commit &nbsp; <code>merge --no-ff name</code></li>
+          <li><code>rebase main</code> replay your commits on top of main</li>
+          <li><code>cherry-pick C3</code> copy one commit here</li>
+          <li><code>reset --hard HEAD~1</code> move the branch back</li>
+          <li><code>tag v1.0</code>, <code>log</code>, <code>status</code>, <code>branch</code>, <code>clear</code></li>
+        </ul>
+      </details>
+    </section>
+
+    <footer>Built to learn branching, so it models commits and pointers only, not files. <a href="https://github.com/Sumitrcs/gitviz">Source code</a></footer>
+  </main>
+  <script type="module" src="dist/app.js"></script>
+</body>
+</html>

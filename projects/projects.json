@@ -925,5 +925,29 @@
    "histogram",
    "cli"
   ]
+ },
+ {
+  "repo": "gitviz",
+  "cat": "web",
+  "lang": "TypeScript",
+  "emoji": "🌿",
+  "title": "gitviz",
+  "desc": "Learn git branching by doing it: type commit, branch, checkout, merge, rebase, reset or cherry-pick and watch the commit graph redraw as SVG. Missions, undo and shareable links. Live demo.",
+  "tags": [
+   "TypeScript",
+   "Git",
+   "SVG"
+  ],
+  "topics": [
+   "git",
+   "learn-git",
+   "branching",
+   "visualization",
+   "svg",
+   "typescript",
+   "education",
+   "interactive"
+  ],
+  "pages": true
  }
 ]
