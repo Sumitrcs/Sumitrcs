@@ -1,0 +1,10 @@
+date,party,type,ref,amount,against
+2026-01-05,Laxmi Packaging,bill,LP-201,"60,000",
+2026-02-10,Laxmi Packaging,payment,UTR-501,"60,000",LP-201
+2026-02-20,Laxmi Packaging,bill,LP-233,"45,000",
+2026-03-01,Kumar Castings,bill,KC-77,"2,40,000",
+2026-03-15,Kumar Castings,payment,UTR-512,"1,00,000",
+2026-04-10,Kumar Castings,payment,UTR-540,"1,40,000",
+2026-03-20,Ravi Prints,bill,RP-9,"18,000",
+2026-04-02,Ravi Prints,payment,UTR-531,"18,000",
+2026-03-05,Big Steel Ltd,bill,BS-1001,"5,00,000",

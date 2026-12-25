@@ -949,5 +949,28 @@
    "interactive"
   ],
   "pages": true
+ },
+ {
+  "repo": "agewise",
+  "cat": "fintech",
+  "lang": "Python",
+  "emoji": "⏳",
+  "title": "agewise",
+  "desc": "Receivables and payables ageing for small businesses: FIFO payment allocation, ageing buckets, DSO, and the MSME 45-day rule with Section 16 interest and a Section 43B(h) year-end check.",
+  "tags": [
+   "Python",
+   "Accounting",
+   "MSME"
+  ],
+  "topics": [
+   "ageing",
+   "receivables",
+   "payables",
+   "msme",
+   "43bh",
+   "accounting",
+   "india",
+   "python"
+  ]
  }
 ]

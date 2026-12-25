@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://sumitrcs.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitrcs.github.io-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-43%20projects-0f9d76?style=for-the-badge&logo=github" alt="43 projects"/></a>
+  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-44%20projects-0f9d76?style=for-the-badge&logo=github" alt="44 projects"/></a>
 </p>
 
 ---
@@ -57,6 +57,7 @@
 | 🧮 [**itc-recon**](https://github.com/Sumitrcs/itc-recon) | GST input tax credit reconciliation: purchase register vs GSTR-2B (portal JSON or CSV). Exact + fuzzy invoice matching, claimable vs at-risk ITC, supplier follow-up list. | `Go` |
 | 📈 [**matchbook**](https://github.com/Sumitrcs/matchbook) | Stock exchange matching engine: limit order book with price-time priority, limit/market/IOC/FOK/post-only orders, cancel and modify. Millions of orders per second, tested against a reference engine. | `Rust` |
 | 📊 [**folio**](https://github.com/Sumitrcs/folio) | Mutual fund & SIP returns for Indian investors: XIRR that matches spreadsheets (Newton + bisection), CAGR, portfolio reports from transactions, SIP and goal planners with step-up and inflation. | `Python` |
+| ⏳ [**agewise**](https://github.com/Sumitrcs/agewise) | Receivables and payables ageing for small businesses: FIFO payment allocation, ageing buckets, DSO, and the MSME 45-day rule with Section 16 interest and a Section 43B(h) year-end check. | `Python` |
 
 ### ⚙️ Systems & computer science from scratch
 
