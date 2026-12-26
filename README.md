@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://sumitrcs.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitrcs.github.io-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-44%20projects-0f9d76?style=for-the-badge&logo=github" alt="44 projects"/></a>
+  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-45%20projects-0f9d76?style=for-the-badge&logo=github" alt="45 projects"/></a>
 </p>
 
 ---
@@ -92,6 +92,7 @@
 | 🧠 [**recall**](https://github.com/Sumitrcs/recall) | Spaced-repetition flashcards in the terminal: the SM-2 algorithm, SQLite storage, CSV import/export, study sessions, streaks and retention stats. Stdlib only. | `Python` |
 | 📝 [**tinyed**](https://github.com/Sumitrcs/tinyed) | A terminal text editor in 1,500 lines of C with no libraries: raw mode, syntax highlighting for 5 languages, search, undo/redo, auto-indent and crash-safe saving. Tested through a pseudo-terminal. | `C` |
 | 🎯 [**volley**](https://github.com/Sumitrcs/volley) | An HTTP load tester like hey/wrk: worker pool, -qps pacing, duration mode, p50/p90/p99 from a constant-memory log-linear histogram, latency chart, grouped errors and JSON output. | `Go` |
+| 📏 [**slocount**](https://github.com/Sumitrcs/slocount) | Count lines of code, comments and blanks per language, like cloc and tokei: a state machine that understands strings, nested block comments, raw strings and char literals. Respects .gitignore and uses every core. | `Rust` |
 
 ### 🌐 Web apps
 

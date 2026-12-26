@@ -972,5 +972,28 @@
    "india",
    "python"
   ]
+ },
+ {
+  "repo": "slocount",
+  "cat": "tools",
+  "lang": "Rust",
+  "emoji": "📏",
+  "title": "slocount",
+  "desc": "Count lines of code, comments and blanks per language, like cloc and tokei: a state machine that understands strings, nested block comments, raw strings and char literals. Respects .gitignore and uses every core.",
+  "tags": [
+   "Rust",
+   "CLI",
+   "State machine"
+  ],
+  "topics": [
+   "sloc",
+   "cloc",
+   "lines-of-code",
+   "rust",
+   "cli",
+   "gitignore",
+   "state-machine",
+   "developer-tools"
+  ]
  }
 ]
