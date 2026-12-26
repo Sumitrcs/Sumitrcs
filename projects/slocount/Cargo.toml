@@ -1,0 +1,22 @@
+[package]
+name = "slocount"
+version = "1.0.0"
+edition = "2024"
+description = "Count lines of code, comments and blanks per language, like cloc and tokei: a small state machine per line that understands strings, nested block comments and docstrings. Respects .gitignore and uses every CPU core. No dependencies."
+license = "MIT"
+authors = ["Sumit <155360729+Sumitrcs@users.noreply.github.com>"]
+repository = "https://github.com/Sumitrcs/slocount"
+keywords = ["sloc", "cloc", "lines-of-code", "statistics", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[lib]
+name = "slocount"
+path = "src/lib.rs"
+
+[[bin]]
+name = "slocount"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
