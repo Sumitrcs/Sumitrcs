@@ -995,5 +995,28 @@
    "state-machine",
    "developer-tools"
   ]
+ },
+ {
+  "repo": "tinyjson",
+  "cat": "tools",
+  "lang": "C",
+  "emoji": "🧩",
+  "title": "tinyjson",
+  "desc": "A strict JSON parser and writer in C11 with a CLI to check, pretty-print and query: recursive descent, UTF-8 and surrogate validation, line:column errors with a caret. Passes all of JSONTestSuite.",
+  "tags": [
+   "C",
+   "Parser",
+   "JSON"
+  ],
+  "topics": [
+   "json",
+   "parser",
+   "c",
+   "recursive-descent",
+   "utf-8",
+   "cli",
+   "rfc8259",
+   "learning"
+  ]
  }
 ]
