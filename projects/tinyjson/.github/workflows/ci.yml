@@ -1,0 +1,17 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        cc: [gcc, clang]
+    steps:
+      - uses: actions/checkout@v4
+      - run: make test CC=${{ matrix.cc }}
+      - run: make sanitize CC=${{ matrix.cc }}
+      - run: git clone --depth 1 https://github.com/nst/JSONTestSuite /tmp/jts
+      - run: make conformance CC=${{ matrix.cc }} SUITE=/tmp/jts/test_parsing

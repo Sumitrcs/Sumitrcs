@@ -1,0 +1,6 @@
+{
+  "name": "tinyjson",
+  "version": "1.0",
+  "tags": ["c", "json"]
+  "license": "MIT"
+}

@@ -1,0 +1,1 @@
+{"shop": "Sharma Kirana", "gstin": "27AAPFU0939F1ZV", "orders": [{"id": 1041, "customer": "Asha", "items": [{"name": "Basmati rice 5kg", "qty": 2, "price": 649.0}, {"name": "Toor dal 1kg", "qty": 1, "price": 172.5}], "paid": true}, {"id": 1042, "customer": "Ravi", "items": [{"name": "Sunflower oil 1L", "qty": 3, "price": 155}], "paid": false, "note": "deliver after 6 pm"}]}
