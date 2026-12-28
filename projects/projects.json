@@ -1018,5 +1018,27 @@
    "rfc8259",
    "learning"
   ]
+ },
+ {
+  "repo": "raftsim",
+  "cat": "systems",
+  "lang": "Go",
+  "emoji": "🗳️",
+  "title": "raftsim",
+  "desc": "The Raft consensus algorithm with a deterministic chaos simulator: leader election, log replication, partitions, crashes and lost messages, with safety rules checked on every tick.",
+  "tags": [
+   "Go",
+   "Distributed Systems",
+   "Consensus"
+  ],
+  "topics": [
+   "raft",
+   "consensus",
+   "distributed-systems",
+   "go",
+   "simulation",
+   "fault-tolerance",
+   "learning"
+  ]
  }
 ]
