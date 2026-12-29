@@ -1248,7 +1248,6 @@ gost gost
 gots got
 gphpen gphpen
 gpsdop gpsdop
-gptq gptq
 grace grace
 grammargenerate grammargener
 grants grant
@@ -3053,7 +3052,6 @@ tempfiles tempfil
 tempo tempo
 tempted tempt
 tennegativecircled tennegativecircl
-tensorshapeproto tensorshapeproto
 tenures tenur
 terminal termin
 terminateread terminateread
@@ -3181,7 +3179,6 @@ tooltiptext tooltiptext
 topart topart
 topil topil
 topologically topolog
-torchenginebuilder torchenginebuild
 torr torr
 toshort toshort
 totaldesired totaldesir
