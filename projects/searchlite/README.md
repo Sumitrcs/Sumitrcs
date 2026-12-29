@@ -108,7 +108,7 @@ A rule like `(m>0) ATIONAL → ATE` only fires if enough word is left. So *relat
 
 The stems aren't real words (*happy* → *happi*), and they don't need to be. The query goes through the same steps, so *happiness* and *happy* meet at *happi*.
 
-This implementation gives the same stem as the reference implementation (NLTK in original-algorithm mode) on **all 101,081 distinct words** found in Python's documentation and source. The tests include all 77 examples from Porter's paper, plus 3,589 word/stem pairs from that comparison.
+This implementation gives the same stem as the reference implementation (NLTK in original-algorithm mode) on **all 101,081 distinct words** found in Python's documentation and source. The tests include all 77 examples from Porter's paper, plus 3,586 word/stem pairs from that comparison.
 
 ### 3. The inverted index
 
@@ -170,7 +170,7 @@ To show *why* a document matched, a window of about 24 words slides over its tex
 - **Stemmer:**
   - every example in Porter's paper;
   - the measure function on the paper's examples;
-  - 3,589 pairs checked against the reference implementation;
+  - 3,586 pairs checked against the reference implementation;
   - the "-ion only after s or t" rule.
 - **Analyzer:** positions and offsets, apostrophes, Hindi words with combining marks, stopword positions, and mixed words.
 - **Ranking:**
