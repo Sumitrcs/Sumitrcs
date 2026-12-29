@@ -1040,5 +1040,27 @@
    "fault-tolerance",
    "learning"
   ]
+ },
+ {
+  "repo": "searchlite",
+  "cat": "tools",
+  "lang": "Python",
+  "emoji": "🔎",
+  "title": "searchlite",
+  "desc": "A full-text search engine from scratch: Unicode tokenizer, Porter stemmer verified on 101k words, positional inverted index, BM25 ranking, phrase/prefix/NOT queries and highlighted snippets.",
+  "tags": [
+   "Python",
+   "Search",
+   "Algorithms"
+  ],
+  "topics": [
+   "search-engine",
+   "bm25",
+   "inverted-index",
+   "porter-stemmer",
+   "information-retrieval",
+   "python",
+   "learning"
+  ]
  }
 ]

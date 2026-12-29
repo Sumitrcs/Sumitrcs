@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchlite"
+version = "1.0.0"
+description = "A full-text search engine from scratch: tokenizer, Porter stemmer, positional inverted index, BM25 ranking, phrase and prefix queries, highlighted snippets. Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sumit", email = "155360729+Sumitrcs@users.noreply.github.com" }]
+keywords = ["search", "bm25", "inverted-index", "porter-stemmer", "information-retrieval", "cli"]
+
+[project.urls]
+Homepage = "https://github.com/Sumitrcs/searchlite"
+
+[project.scripts]
+searchlite = "searchlite.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["searchlite"]
