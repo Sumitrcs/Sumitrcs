@@ -1,0 +1,77 @@
+:root {
+  --ink: #18181b;
+  --muted: #52525b;
+  --line: #e4e4e7;
+  --card: #ffffff;
+  --page: #f4f4f5;
+  --pass: #166534;
+  --fail: #b91c1c;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--page);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 40px; }
+header h1 { margin: 0 0 4px; font-size: 2rem; }
+header p, .hint { color: var(--muted); margin: 0 0 16px; }
+h2 { margin: 0 0 12px; font-size: 1.2rem; }
+code { background: #f4f4f5; padding: 1px 4px; border-radius: 4px; font-size: 0.9em; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 18px; }
+
+.inputs { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.inputs label { flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.9rem; }
+.field { display: flex; border: 1px solid #a1a1aa; border-radius: 8px; overflow: hidden; }
+.field input[type="color"] { width: 48px; border: 0; padding: 0; background: none; cursor: pointer; flex: none; height: 42px; }
+.field input:not([type]) { flex: 1; min-width: 0; border: 0; padding: 10px; font: 1rem ui-monospace, Menlo, Consolas, monospace; }
+input[aria-invalid="true"] { background: #fef2f2; outline: 2px solid var(--fail); }
+button { font: inherit; border: 1px solid #a1a1aa; background: #fff; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+button:hover { background: #f4f4f5; }
+#swap { height: 44px; font-size: 1.2rem; }
+
+.result { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 8px; }
+.preview { border-radius: 10px; padding: 18px; border: 1px solid var(--line); overflow-wrap: anywhere; }
+.preview p { margin: 0 0 10px; }
+.preview .large { font-size: 24px; }
+.preview .small { font-size: 13px; }
+.ui { display: flex; align-items: center; gap: 12px; }
+.icon { font-size: 22px; }
+.outline { border: 2px solid var(--fg); border-radius: 6px; padding: 4px 12px; font-weight: 600; }
+.ratio-label { color: var(--muted); font-size: 0.85rem; }
+.ratio { font-size: 2.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.checks { list-style: none; padding: 0; margin: 8px 0 0; }
+.checks li { padding: 5px 0; border-bottom: 1px solid var(--line); }
+.checks small { color: var(--muted); }
+.mark { display: inline-block; min-width: 4.5em; font-weight: 700; }
+.pass .mark { color: var(--pass); }
+.fail .mark { color: var(--fail); }
+
+.inline { display: inline-flex; gap: 8px; align-items: center; margin-bottom: 12px; font-weight: 600; }
+select { font: inherit; padding: 6px; border-radius: 6px; max-width: 100%; }
+.suggestions { display: flex; flex-direction: column; gap: 8px; }
+.suggestion { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.chip { display: inline-grid; place-items: center; width: 52px; height: 36px; border-radius: 6px; border: 1px solid var(--line); font-weight: 700; font-size: 1.1rem; }
+.ok { color: var(--pass); margin: 0; }
+.warn { color: var(--fail); margin: 0; }
+
+.vision { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+figure { margin: 0; }
+.sim { border-radius: 8px; padding: 14px; font-weight: 600; border: 1px solid var(--line); }
+figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+
+textarea { width: 100%; font: 0.95rem ui-monospace, Menlo, Consolas, monospace; padding: 8px; border-radius: 8px; border: 1px solid #a1a1aa; margin-bottom: 12px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 0.8rem; }
+th { font: 600 0.72rem ui-monospace, Menlo, Consolas, monospace; padding: 4px; color: var(--muted); white-space: nowrap; }
+td { width: 64px; height: 48px; text-align: center; border: 2px solid #fff; cursor: pointer; }
+td b { display: block; font-size: 0.95rem; }
+td small { font-size: 0.68rem; }
+td.bad small { text-decoration: line-through; }
+td.same { background: #fafafa; color: #a1a1aa; cursor: default; }
+footer { color: var(--muted); font-size: 0.85rem; }
+footer a { color: #1d4ed8; }
+
+@media (max-width: 640px) {
+  .result { grid-template-columns: 1fr; }
+  header h1 { font-size: 1.6rem; }
+}

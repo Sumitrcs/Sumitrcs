@@ -1,0 +1,26 @@
+{
+  "name": "contrastkit",
+  "version": "1.0.0",
+  "description": "Color contrast checker for accessible design: WCAG 2.2 contrast ratios, AA/AAA results, fixes that keep the hue (via OKLCH), color-blindness previews and a palette matrix. A CSS color parser and color math in TypeScript, no dependencies.",
+  "type": "module",
+  "main": "src/color.ts",
+  "exports": {
+    ".": "./src/color.ts",
+    "./wcag": "./src/wcag.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "build": "node build.mjs",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "keywords": ["accessibility", "a11y", "wcag", "contrast", "color", "oklch", "color-blindness", "typescript"],
+  "author": "Sumit (https://github.com/Sumitrcs)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sumitrcs/contrastkit.git"
+  }
+}

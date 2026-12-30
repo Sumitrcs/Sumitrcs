@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://sumitrcs.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitrcs.github.io-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-48%20projects-0f9d76?style=for-the-badge&logo=github" alt="48 projects"/></a>
+  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-49%20projects-0f9d76?style=for-the-badge&logo=github" alt="49 projects"/></a>
 </p>
 
 ---
@@ -108,6 +108,7 @@
 | 📡 [**upwatch**](https://github.com/Sumitrcs/upwatch) | Self-hosted uptime monitor and status page: concurrent HTTP checks, debounced Slack/Discord webhook alerts, incidents, 24-hour uptime bars and latency percentiles. One Go binary. | `Go` |
 | ⚛️ [**tinyui**](https://github.com/Sumitrcs/tinyui) · [**live demo**](https://sumitrcs.github.io/tinyui/) | A React-style UI library from scratch: virtual DOM, keyed diffing with the fewest DOM moves (longest increasing subsequence), function components, hooks and batched updates. Live demo. | `TypeScript` |
 | 🌿 [**gitviz**](https://github.com/Sumitrcs/gitviz) · [**live demo**](https://sumitrcs.github.io/gitviz/) | Learn git branching by doing it: type commit, branch, checkout, merge, rebase, reset or cherry-pick and watch the commit graph redraw as SVG. Missions, undo and shareable links. Live demo. | `TypeScript` |
+| 🌗 [**contrastkit**](https://github.com/Sumitrcs/contrastkit) · [**live demo**](https://sumitrcs.github.io/contrastkit/) | Color contrast checker for accessible design: WCAG 2.2 AA/AAA, fixes that keep the hue via OKLCH, color-blindness previews and a palette matrix. CSS color parser matches Chromium. Live demo. | `TypeScript` |
 <!-- projects:end -->
 
 ## 📊 GitHub stats
