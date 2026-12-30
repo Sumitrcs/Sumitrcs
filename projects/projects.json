@@ -1062,5 +1062,29 @@
    "python",
    "learning"
   ]
+ },
+ {
+  "repo": "contrastkit",
+  "cat": "web",
+  "lang": "TypeScript",
+  "emoji": "🌗",
+  "title": "contrastkit",
+  "desc": "Color contrast checker for accessible design: WCAG 2.2 AA/AAA, fixes that keep the hue via OKLCH, color-blindness previews and a palette matrix. CSS color parser matches Chromium. Live demo.",
+  "tags": [
+   "TypeScript",
+   "Accessibility",
+   "Color"
+  ],
+  "topics": [
+   "accessibility",
+   "wcag",
+   "color-contrast",
+   "oklch",
+   "color-blindness",
+   "css",
+   "typescript",
+   "learning"
+  ],
+  "pages": true
  }
 ]

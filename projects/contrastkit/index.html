@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>contrastkit: color contrast checker (WCAG 2.2)</title>
+  <meta name="description" content="Check text and background colors against WCAG 2.2 AA and AAA, get fixes that keep your hue, preview color blindness, and test a whole palette at once. Runs in your browser." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23111'/%3E%3Cpath d='M8 2a6 6 0 0 0 0 12z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>contrastkit</h1>
+      <p>Is your text readable? Check a color pair against WCAG 2.2, fix it without changing the hue, and see it the way people with color blindness do.</p>
+    </header>
+
+    <section class="card" id="pair">
+      <div class="inputs">
+        <label>Text color
+          <span class="field"><input type="color" id="fg-pick" aria-label="Pick text color" /><input id="fg" value="#3b82f6" spellcheck="false" autocomplete="off" /></span>
+        </label>
+        <button id="swap" type="button" title="Swap text and background" aria-label="Swap colors">⇄</button>
+        <label>Background
+          <span class="field"><input type="color" id="bg-pick" aria-label="Pick background color" /><input id="bg" value="#ffffff" spellcheck="false" autocomplete="off" /></span>
+        </label>
+      </div>
+      <p class="hint">Any CSS color works: <code>#1a2b3c</code>, <code>rgb(20 40 60 / 80%)</code>, <code>hsl(210 60% 40%)</code>, <code>oklch(0.6 0.15 250)</code>, <code>rebeccapurple</code>…</p>
+
+      <div class="result">
+        <div id="preview" class="preview">
+          <p class="large">Large text (24px)</p>
+          <p>Normal body text, the size most of a page is set in.</p>
+          <p class="small">Small print is the hardest to read.</p>
+          <span class="ui"><span class="icon" aria-hidden="true">★</span><span class="outline">Button</span></span>
+        </div>
+        <div class="score">
+          <div class="ratio-label">Contrast ratio</div>
+          <div id="ratio" class="ratio" aria-live="polite">–</div>
+          <ul id="checks" class="checks"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Fix it</h2>
+      <label class="inline">Target
+        <select id="target">
+          <option value="4.5">AA: 4.5:1 (normal text)</option>
+          <option value="3">AA large / UI: 3:1</option>
+          <option value="7">AAA: 7:1</option>
+        </select>
+      </label>
+      <div id="suggestions" class="suggestions"></div>
+    </section>
+
+    <section class="card">
+      <h2>Color vision</h2>
+      <p class="hint">About 1 in 12 men and 1 in 200 women see colors differently. Contrast comes from brightness, so a pair that passes usually still works.</p>
+      <div id="vision" class="vision"></div>
+    </section>
+
+    <section class="card">
+      <h2>Palette matrix</h2>
+      <p class="hint">Every text/background combination from your palette. Click a cell to check it above.</p>
+      <textarea id="palette" rows="3" spellcheck="false" aria-label="Palette colors">#0f172a, #334155, #64748b, #e2e8f0, #ffffff, #2563eb, #dc2626, #f59e0b</textarea>
+      <div class="table-wrap"><table id="matrix"></table></div>
+    </section>
+
+    <footer>
+      <p>WCAG 2.2 rules: 4.5:1 for normal text, 3:1 for large text (24px, or 18.66px bold) and UI components, 7:1 and 4.5:1 for AAA. Ratios are cut, never rounded up: 4.499 fails.</p>
+      <p><a href="https://github.com/Sumitrcs/contrastkit">Source on GitHub</a> · MIT · by <a href="https://github.com/Sumitrcs">Sumit</a></p>
+    </footer>
+  </main>
+  <script type="module" src="dist/app.js"></script>
+</body>
+</html>
