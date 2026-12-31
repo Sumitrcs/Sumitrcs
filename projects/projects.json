@@ -1086,5 +1086,28 @@
    "learning"
   ],
   "pages": true
+ },
+ {
+  "repo": "paisa",
+  "cat": "fintech",
+  "lang": "Rust",
+  "emoji": "🪙",
+  "title": "paisa",
+  "desc": "Exact money arithmetic for rupees: integer paise instead of floats, seven rounding modes checked against Python's decimal, bill splits that never lose a paisa, GST breakups, lakh/crore formatting and amounts in words.",
+  "tags": [
+   "Rust",
+   "Finance",
+   "GST"
+  ],
+  "topics": [
+   "money",
+   "rupee",
+   "gst",
+   "rounding",
+   "finance",
+   "india",
+   "rust",
+   "learning"
+  ]
  }
 ]

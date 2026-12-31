@@ -1,0 +1,22 @@
+[package]
+name = "paisa"
+version = "1.0.0"
+edition = "2024"
+description = "Exact money arithmetic for Indian rupees: integer paise instead of floats, every rounding mode, splitting without losing a paisa, GST breakups, lakh/crore formatting and cheque-style amounts in words. No dependencies."
+license = "MIT"
+authors = ["Sumit <155360729+Sumitrcs@users.noreply.github.com>"]
+repository = "https://github.com/Sumitrcs/paisa"
+keywords = ["money", "rupee", "gst", "rounding", "finance"]
+categories = ["finance", "command-line-utilities"]
+
+[lib]
+name = "paisa"
+path = "src/lib.rs"
+
+[[bin]]
+name = "paisa"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
