@@ -1109,5 +1109,28 @@
    "rust",
    "learning"
   ]
+ },
+ {
+  "repo": "tinyfs",
+  "cat": "systems",
+  "lang": "C",
+  "emoji": "💽",
+  "title": "tinyfs",
+  "desc": "A small Unix-style file system inside one image file: superblock, bitmaps, inodes with indirect and double-indirect blocks, directories, hard links, holes, and an fsck that finds corruption. Model-tested and clean under ASan.",
+  "tags": [
+   "C",
+   "File Systems",
+   "Storage"
+  ],
+  "topics": [
+   "filesystem",
+   "inode",
+   "fsck",
+   "operating-systems",
+   "storage",
+   "c",
+   "systems-programming",
+   "learning"
+  ]
  }
 ]

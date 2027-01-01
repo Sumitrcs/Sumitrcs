@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://sumitrcs.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitrcs.github.io-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-50%20projects-0f9d76?style=for-the-badge&logo=github" alt="50 projects"/></a>
+  <a href="https://github.com/Sumitrcs?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-51%20projects-0f9d76?style=for-the-badge&logo=github" alt="51 projects"/></a>
 </p>
 
 ---
@@ -79,6 +79,7 @@
 | 🗃️ [**pagedb**](https://github.com/Sumitrcs/pagedb) | An on-disk key-value database built on a B+tree of 4 KiB pages, like SQLite's storage: page splits, leaf-linked range scans, a page cache with fsync, invariant checker and REPL. | `Rust` |
 | λ [**tinylisp**](https://github.com/Sumitrcs/tinylisp) | A Scheme-like Lisp interpreter in C with a mark-and-sweep garbage collector, closures and proper tail calls. GC stress mode plus AddressSanitizer catches every missing root. | `C` |
 | 🗳️ [**raftsim**](https://github.com/Sumitrcs/raftsim) | The Raft consensus algorithm with a deterministic chaos simulator: leader election, log replication, partitions, crashes and lost messages, with safety rules checked on every tick. | `Go` |
+| 💽 [**tinyfs**](https://github.com/Sumitrcs/tinyfs) | A small Unix-style file system inside one image file: superblock, bitmaps, inodes with indirect and double-indirect blocks, directories, hard links, holes, and an fsck that finds corruption. Model-tested and clean under ASan. | `C` |
 
 ### 🛠️ Developer tools & backend
 
