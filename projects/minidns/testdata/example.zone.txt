@@ -1,0 +1,23 @@
+# example.zone as read by dnspython: name ttl type data
+example.com. 3600 SOA ns1.example.com. hostmaster.example.com. 2027010201 7200 900 1209600 300
+example.com. 3600 NS ns1.example.com.
+example.com. 3600 NS ns2.example.net.
+example.com. 3600 MX 10 mail.example.com.
+example.com. 3600 MX 20 backup-mail.example.net.
+example.com. 3600 A 192.0.2.1
+example.com. 3600 TXT "v=spf1 mx -all"
+ns1.example.com. 3600 A 192.0.2.53
+mail.example.com. 3600 A 192.0.2.25
+mail.example.com. 3600 AAAA 2001:db8::25
+www.example.com. 300 A 192.0.2.10
+www.example.com. 300 A 192.0.2.11
+www.example.com. 3600 AAAA 2001:db8::10
+blog.example.com. 3600 CNAME www.example.com.
+docs.example.com. 3600 CNAME blog.example.com.
+shop.example.com. 3600 CNAME shops.example.org.
+_sip._tcp.example.com. 3600 SRV 10 60 5060 sip.example.com.
+sip.example.com. 3600 A 192.0.2.60
+a.deep.tree.example.com. 3600 TXT "deep.tree and tree exist, with no records of their own"
+hello.example.com. 3600 TXT "Hello, \"DNS\"!" "a second string"
+dev.example.com. 3600 NS ns.dev.example.com.
+ns.dev.example.com. 3600 A 192.0.2.200

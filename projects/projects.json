@@ -1132,5 +1132,28 @@
    "systems-programming",
    "learning"
   ]
+ },
+ {
+  "repo": "minidns",
+  "cat": "web",
+  "lang": "Go",
+  "emoji": "🌐",
+  "title": "minidns",
+  "desc": "DNS from scratch: hand-written RFC 1035 packet encoder/decoder with name compression, a zone-file parser, an authoritative UDP/TCP server with delegation and truncation, and a dig-like client that explains every byte. Checked against dnspython.",
+  "tags": [
+   "Go",
+   "DNS",
+   "Networking"
+  ],
+  "topics": [
+   "dns",
+   "networking",
+   "protocol",
+   "zone-file",
+   "golang",
+   "udp",
+   "learning",
+   "rfc1035"
+  ]
  }
 ]
