@@ -1,0 +1,34 @@
+; A small zone for example.com, used by the tests and the README.
+$ORIGIN example.com.
+$TTL 1h
+
+@           IN  SOA   ns1 hostmaster (
+                      2027010201 ; serial: the date and a counter
+                      2h         ; refresh
+                      15m        ; retry
+                      2w         ; expire
+                      5m )       ; minimum: how long "no such name" is cached
+            IN  NS    ns1
+            IN  NS    ns2.example.net.
+            IN  MX    10 mail
+            IN  MX    20 backup-mail.example.net.
+            IN  A     192.0.2.1
+            IN  TXT   "v=spf1 mx -all"
+
+ns1         IN  A     192.0.2.53
+mail        IN  A     192.0.2.25
+            IN  AAAA  2001:db8::25
+www     300 IN  A     192.0.2.10
+            IN  A     192.0.2.11
+            IN  AAAA  2001:db8::10
+blog        IN  CNAME www
+docs        IN  CNAME blog          ; a chain: docs -> blog -> www
+shop        IN  CNAME shops.example.org.
+_sip._tcp   IN  SRV   10 60 5060 sip
+sip         IN  A     192.0.2.60
+a.deep.tree IN  TXT   "deep.tree and tree exist, with no records of their own"
+hello       IN  TXT   "Hello, \"DNS\"!" "a second string"
+
+; dev.example.com is handed to other servers: a delegation with glue.
+dev         IN  NS    ns.dev
+ns.dev      IN  A     192.0.2.200
